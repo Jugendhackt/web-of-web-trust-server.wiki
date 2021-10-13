@@ -1,1 +1,1 @@
-All documentation is licensed under the [GNU Free Documentation License 1.3](https://www.gnu.org/licenses/fdl-1.3.txt) @ Web of Web Trust Contributors
+All documentation is licensed under the [GNU Free Documentation License 1.3](https://www.gnu.org/licenses/fdl-1.3.txt) @ [Web of Web Trust Contributors](https://github.com/Jugendhackt/web-of-web-trust-server/graphs/contributors)
