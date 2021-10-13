@@ -1,0 +1,1 @@
+All documentation is licensed under the [GNU Free Documentation License 1.3](https://www.gnu.org/licenses/fdl-1.3.txt) @ Web of Web Trust Contributors
