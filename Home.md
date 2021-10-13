@@ -33,3 +33,22 @@ The API will then return all domains that start with the supplied characters in 
 By using this technique the server may not know the specifc request domain.
 
 > This will also over time make the reversing of hash -> FQDn harder, since domains in the database will grow.
+
+
+## Credits
+
+Original Developers from [Jugendhackt Berlin 2021](https://jugendhackt.org/):
+
+- Cobalt – [GitLab](https://gitlab.cobalt.rocks/cobalt/) | [Website](https://cobalt.rocks)
+- e1mo – [GitHub](https://github.com/e1mo)
+- em0lar – [GitHub](https://github.com/em0lar) | [Website](https://em0lar.de/)
+- funi0n – [GitHub](https://github.com/funi0n)
+- NecnivlixAlpaka – [GitHub](https://github.com/NecnivlixAlpaka)
+- Schmensch – [GitHub](https://github.com/Schmensch)
+- smyril42 – [GitHub](https://github.com/smyril42)
+- Vincent – [GitHub](https://github.com/alpakathrowaway)
+- Wolfaround – [GitHub](https://github.com/Wolfaround)
+
+And our mentor:
+
+- pajowu – [GitHub](https://github.com/pajowu) | [Website](https://pajowu.de/)
