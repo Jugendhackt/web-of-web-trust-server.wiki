@@ -1,6 +1,6 @@
-# Web of Web Trust Backend
+# Web of Web Trust Server
 
-The web of web trust backend. Making the web a bit more assessable ⚖️
+Making the web a bit more assessable ⚖️
 
 ## Idea
 
