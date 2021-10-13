@@ -1,5 +1,3 @@
-# Web of Web Trust Server
-
 Making the web a bit more assessable ⚖️
 
 ## Idea
